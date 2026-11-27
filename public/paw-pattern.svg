@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300">
+  <defs>
+    <g id="paw" fill="none" stroke="#000" stroke-width="2.8" stroke-linejoin="round">
+      <ellipse cx="-10" cy="-3" rx="3.2" ry="4.2" transform="rotate(-30 -10 -3)"/>
+      <ellipse cx="-4" cy="-9" rx="3.1" ry="4.5" transform="rotate(-12 -4 -9)"/>
+      <ellipse cx="4" cy="-9" rx="3.1" ry="4.5" transform="rotate(12 4 -9)"/>
+      <ellipse cx="10" cy="-3" rx="3.2" ry="4.2" transform="rotate(30 10 -3)"/>
+      <path d="M0 1c-4 0-5 3-8 6-3 4 0 8 4 7l4-1 4 1c4 1 7-3 4-7-3-3-4-6-8-6Z"/>
+    </g>
+  </defs>
+  <use href="#paw" transform="translate(39 39) rotate(-19)"/>
+  <use href="#paw" transform="translate(131 72) rotate(16)"/>
+  <use href="#paw" transform="translate(225 33) rotate(-12)"/>
+  <use href="#paw" transform="translate(320 66) rotate(18)"/>
+  <use href="#paw" transform="translate(68 123) rotate(12)"/>
+  <use href="#paw" transform="translate(191 111) rotate(-18)"/>
+  <use href="#paw" transform="translate(273 145) rotate(9)"/>
+  <use href="#paw" transform="translate(30 202) rotate(-20)"/>
+  <use href="#paw" transform="translate(129 177) rotate(15)"/>
+  <use href="#paw" transform="translate(212 207) rotate(-13)"/>
+  <use href="#paw" transform="translate(326 224) rotate(17)"/>
+  <use href="#paw" transform="translate(82 260) rotate(-11)"/>
+  <use href="#paw" transform="translate(165 274) rotate(16)"/>
+  <use href="#paw" transform="translate(264 266) rotate(-19)"/>
+</svg>
